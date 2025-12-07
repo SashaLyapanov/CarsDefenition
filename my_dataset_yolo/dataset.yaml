@@ -1,0 +1,17 @@
+names:
+- Bus
+- Passenger_car
+- Truck_up_2_tons
+- Road_train_20_tons
+- Small_road_train
+- Road_train_over_30_tons
+- Truck_over_14_tonn
+- Truck_up_to_6_tonn
+- Truck_up_to_8_tonn
+- Truck_up_to_14_tonn
+- Motorcycles_and_mopeds
+nc: 11
+path: my_dataset_yolo
+train: images/train
+val: images/val
+test: images/val

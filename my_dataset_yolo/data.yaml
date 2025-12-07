@@ -1,0 +1,17 @@
+names:
+- Autobus
+- Logkovaia_mashina
+- Gruzovik_do_2_tonn
+- Autopoezd20Tonn
+- AutopoezdMalenkiy
+- AutopoezdSvishe30Tonn
+- Gruzovik_bolshe_14_tonn
+- Gruzovik_do_6_tonn
+- Gruzovik_do_8_tonn
+- Gruzovik_do_14_tonn
+- MotocicleAndMopeds
+nc: 11
+path: my_dataset_yolo
+train: images/train
+val: images/val
+test: images/val
